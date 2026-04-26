@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../cm/cm.csproj" />
+  <Project Path="../ContactManagerTests_Array/ContactManagerTests_Array.csproj" />
+  <Project Path="ContactManager_Array.csproj" />
+</Solution>
